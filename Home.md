@@ -19,23 +19,23 @@ Then, reveal "Utilities" of Xcode, select the UITextView and configure its in Id
 + Configuration programmatically
 Set placeholder text
 
-`[self.textView setPlaceholderText:@"This is programmatically configured placeholder"];`
+    [self.textView setPlaceholderText:@"This is programmatically configured placeholder"];
 
 Set placeholder color
 
-    `[self.textView setPlaceholderColor:[UIColor blackColor]];`
+    [self.textView setPlaceholderColor:[UIColor blackColor]];
 
 Set placeholder animation duration
 
-    `[self.textView setPlaceholderAnimationDurationFloat:0.3];
+    [self.textView setPlaceholderAnimationDurationFloat:0.3];
     // Alternative setting placeholderAnimationDuration
-    [self.textView setPlaceholderAnimationDuration:[NSNumber numberWithFloat:0.3]];`
+    [self.textView setPlaceholderAnimationDuration:[NSNumber numberWithFloat:0.3]];
 
 Set placeholderFrame
 
-    `[self.textView setPlaceholderBounds:CGRectMake(8, 8, self.textView.frame.size.width - 16, 0)];
+    [self.textView setPlaceholderBounds:CGRectMake(8, 8, self.textView.frame.size.width - 16, 0)];
     // Alternative setting placeholderFrame
-    [self.textView setPlaceholderFrame:[NSValue valueWithCGRect:CGRectMake(8, 8, self.textView.frame.size.width - 16, 0)]];`
+    [self.textView setPlaceholderFrame:[NSValue valueWithCGRect:CGRectMake(8, 8, self.textView.frame.size.width - 16, 0)]];
 
 
 ### Please feel free to advise me in any aspects might improve this library
